@@ -1,5 +1,7 @@
 # Juliet
 
+**Live site:** [https://juliet-pi.vercel.app](https://juliet-pi.vercel.app)
+
 Website for Juliet, an Asian & European tapas restaurant, built with plain HTML, CSS, and JavaScript.
 
 ## Features
